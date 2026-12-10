@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<!--
+    Anything you put in between the double-dash arrow symbols shown around
+    this block of text is designated a 'comment' intended for human coders
+    and ignored by the computer. The top "<!DOCTYPE html>" line of code 
+    declares that this text file is to be interpreted as HTML code.
+-->
+
+<html lang=en>
+<!--
+    This opening tag marks the start of the html code.  Everything below
+    until the </html> closing tag is part of this element. "lang" is an
+    attribute defining the language of the website. The value "en" 
+    indicates this site is written in English. We indent the content
+    inside an element to make it easier for people to read and understand.
+-->
+
+    <head>
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
+
+    <!--Code *about* the website, NOT displayed in the browser window.-->
+
+        <meta charset="UTF-8"> <!--Sets site to use standard characters.-->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Sizes your site to the visitor's screen size -->
+
+        <meta name="author" content="Julian Silva">
+        <!--
+            Some tags like "meta" are self-closing. They have "attributes" 
+            but no inner content and they don't need or use a closing tag.
+        -->
+
+        <title>The Mystery Black Box Investigation</title>
+        <!--The 'title' is what's displayed in the browser tab.-->
+
+        <link rel="stylesheet" href="style.css">
+        <!--
+            HTML (HyperText Markup Language) code is for the website 
+            content. CSS (Cascading Style Sheets) code is for the website 
+            style. The line above tells the browser the file location and 
+            file name to find this code that you'll write/edit there.
+        -->
+
+        <link rel="icon" type="image/png" href="favicon.png">
+        <!--
+            When you make a favicon, export/name it exactly favicon.png
+            and upload to the top level of your repo, then this line of
+            code will use it as your site icon in the browser tab.
+        -->
+
+    </head>
+
+    <body> <!--Everything to be displayed in the browser window.-->
+
+        <!-- all of the code you have written so far gets pasted in here -->
+
+
+<h1>The Mystery Black Box Investigation</h1>
+<h2>Background Information</h2>
+<p>	We are in Engineering Science University Magnet School in the New Haven district in the 9th grade class new media and tech for social change, and the block box is a box that stores water inside of it sometimes when water is poured into it, but sometimes it releases the stored water when poured again. Our challenge is to recreate the black box as a project and come to a conclusion on what's inside the mystery black box.</p>
+<h2>CLAIM</h2>
+<p>	I believe that the black box contains a tipping bucket.</p>
+<h2>EVIDENCE</h2>
+<p>	The data shows a clear pattern, for two or three pours in a row, little to no water comes out of the box at all. Then, on the next pour, a huge amount of water rushes out way more than what I just poured in.
+<h3>Image</h3>
+<img src="media/IMG_0281.JPG" alt="" width="500">
+
+<h3>Materials</h3>
+<ul>
+	<li>2 Tubes</li>
+	<li>chopsticks</li>
+	<li>2 Bins</li>
+	<li>Funnel</li>
+	<li>Cup</li>
+</ul>
+<img src="media/IMG_0983.JPG" alt="" width="500">
+<h3>Procedure</h3>
+<ol>
+	<li>Gather materials</li>
+	<li>Pour a specific amount of water inside the funnel</hi>
+	<li>Record the output of the water</li>
+	<li>Repeat until a pattern and/or conclusion is made
+</ol>
+<p>	When I built my model using a bin balanced on chopsticks  above a bin, connected to a cup glued to the funnel so all the water would pour inside the bin, then we placed another larger bin under it to collect the spilled water so we could measure it for data it did the exact same thing. It held onto the water for a few turns and then dumped it all out at once exact same as the black box</p>
+<h3>My Own Box Data</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <tr>
+    <th>Trial</th>
+    <th>Volume of Water Input (mL)</th>
+    <th>Volume of Water Output (mL)</th>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>1000</td>
+    <td>0</td>
+  </tr>
+  <tr align="center">
+    <td>2</td>
+    <td>1000</td>
+    <td>0</td>
+  </tr>
+  <tr align="center">
+    <td>3</td>
+    <td>1000</td>
+    <td>2000</td>
+  </tr>
+</table>
+
+<h3>Mystery Black Box Data</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <tr>
+    <th>Trial</th>
+    <th>Volume of Water Input (mL)</th>
+    <th>Volume of Water Output (mL)</th>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>1000</td>
+    <td>0</td>
+  </tr>
+  <tr align="center">
+    <td>2</td>
+    <td>1000</td>
+    <td>790</td>
+  </tr>
+  <tr align="center">
+    <td>3</td>
+    <td>1000</td>
+    <td>840</td>
+  </tr>
+</table>
+<img src="media/IMG_0974.JPG" alt="" width="500">
+<h2>REASONING</h2>
+<p>		the tipping bucket explains why the water is held back and then dumped all at once. Because the bucket is balanced on a pivot point (like my cup on the chopsticks), it stays upright and catches the water during the first few pours, which is why nothing comes out.</p>
+<p>	Once the water builds up on one side and becomes too heavy gravity tips the bucket over and the water is released. This explains the data from both my model and the mystery black box.</p>
+<p>You can see this same pattern in both tests. In my model, the bin held the first two 1,000 mL pours so 0 mL came out, until the third pour made it too heavy and it dumped 2,000 mL all at once. The mystery box did almost the exact same thing by holding the first 1,000 mL pour (0 mL out) and then tipping on the next two pours to release 790 mL and 840 mL. Since both setups contain the water until it hits a certain weight and then dump it in a rush, there is most likely a tipping bucket inside the mystery box.</p>
+
+<h2>DIGITAL PHOTOGRAPHY, DESIGN, AND ANIMATION WORK</h2>
+
+<h3>Photography with Professional dSLR Cameras</h3>
+<p>Using the of rule of thirds, framing, and angle we were able to compose and capture photographs of our physical model building and testing process. We documented us creating, testing, and even photographing</p>
+<img src="media/photography.JPG" alt="" width="500">
+
+<img src="media/IMG_0289.JPG" alt="" width="500">
+
+<img src="media/IMG_0276.JPG" alt="" width="500">
+
+<h3>2D Design & Animation in Adobe Photoshop</h3>
+<p>My Initial brainstorming, and photoshop work with tablet/brushes and many other tools, we each made our own sketches before we began anything else. We also did daily Pictionary challenges that helped hone our skills of 2D design.</p>
+
+
+<img src="media/julian2AMegentablackboxdiagram.JPG" alt="initial brainstorming sketch" width="300" height="300">
+
+<h3>3D Design & Animation in Autodesk Maya</h3>
+<img src="media/BlackBoxAnimation.GIF" alt="" width="500" height="300">
+
+<p>During this project I modeled of objects using basic and advanced object and component manipulation and modeling tools, such as adding shapes, translate, rotate, scale, channel/input changes, extrude, bevel, multicut, connect, curve/sweep mesh, booleans, etc.
+I also Added and customized materials, lighting, to create a realistic rendering as you can see with the GIF above.
+I rigged and animated the hand you see in the GIF and brought it to life.  I Include hand rig/control, keyframing, and camera animation as you can see In the GIF above.
+
+<h2>Portrait of a graduate reflection</h2>
+<p>During this project, I most demonstrated being a Resilient Learner. When some of the code got very confusing, I didn't give up. Instead, I kept working and asked questions to the rubber duck, my classmates and if it isn't solved by then I ask my teacher Mr. Sinusas. This helped me grow because I learned how to continue working even when facing hard problems to solve.</p> 
